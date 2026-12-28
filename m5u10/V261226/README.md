@@ -3,7 +3,7 @@
 **Pre-built Z ROM for Shanling M5 Ultra 10th Anniversary.** Keeps stock kernel and player binary unchanged.
 
 > [!WARNING]
-> **Shanling M5 Ultra 10th Anniversary (`Shanling M5 Ultra_10th`) is NOT Shanling M5 Ultra.** Never flash this ROM onto a standard Shanling M5 Ultra. See [disclaimer](../../README.md#disclaimer).
+> **Shanling M5 Ultra 10th Anniversary (`Shanling M5 Ultra_10th`) is NOT Shanling M5 Ultra.** Never flash this ROM onto a Shanling M5 Ultra. See [disclaimer](../../README.md#disclaimer).
 
 ## Base stock ROM
 
@@ -25,11 +25,11 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | System Setting | Z menu | About |
 | :---: | :---: | :---: |
-| <img src="screenshots/settings.png" alt="System Setting with Z menu" width="240"> | <img src="screenshots/z_menu.png" alt="Z menu (UI, Music, System)" width="240"> | <img src="screenshots/about.png" alt="About showing Z V261226" width="240"> |
+| <img src="../../screenshots/V261226/settings.png" alt="System Setting with Z menu" width="240"> | <img src="../../screenshots/V261226/z_menu.png" alt="Z menu (UI, Music, System)" width="240"> | <img src="../../screenshots/V261226/about.png" alt="About showing Z V261226" width="240"> |
 
 | UI submenu | Music submenu | System submenu |
 | :---: | :---: | :---: |
-| <img src="screenshots/z_ui.png" alt="Z UI submenu" width="240"> | <img src="screenshots/z_music.png" alt="Z Music submenu" width="240"> | <img src="screenshots/z_system.png" alt="Z System submenu" width="240"> |
+| <img src="../../screenshots/V261226/z_ui.png" alt="Z UI submenu" width="240"> | <img src="../../screenshots/V261226/z_music.png" alt="Z Music submenu" width="240"> | <img src="../../screenshots/V261226/z_system.png" alt="Z System submenu" width="240"> |
 
 ### UI
 
@@ -43,7 +43,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | Sort by Modified (newest) |
 | :---: |
-| <img src="screenshots/folder_sort_mtime.png" alt="Sort by Modified (newest)" width="240"> |
+| <img src="../../screenshots/V261226/folder_sort_mtime.png" alt="Sort by Modified (newest)" width="240"> |
 
 #### Long filenames
 
@@ -55,7 +55,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | Long filenames menu | Show beginning | Show end |
 | :---: | :---: | :---: |
-| <img src="screenshots/long_filenames_menu.png" alt="Long filenames menu" width="240"> | <img src="screenshots/long_filenames_start.png" alt="Show beginning" width="240"> | <img src="screenshots/long_filenames_end.png" alt="Show end" width="240"> |
+| <img src="../../screenshots/V261226/long_filenames_menu.png" alt="Long filenames menu" width="240"> | <img src="../../screenshots/V261226/long_filenames_start.png" alt="Show beginning" width="240"> | <img src="../../screenshots/V261226/long_filenames_end.png" alt="Show end" width="240"> |
 
 #### Boot cover
 
@@ -67,7 +67,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | Default Z boot cover |
 | :---: |
-| <img src="screenshots/boot_logo.png" alt="Default Z boot cover" width="240"> |
+| <img src="../../screenshots/V261226/boot_logo.png" alt="Default Z boot cover" width="240"> |
 
 #### Easy edge swipe
 
@@ -93,7 +93,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | Night brightness | Warm display tint |
 | :---: | :---: |
-| <img src="screenshots/night_bright_menu.png" alt="Night brightness menu" width="240"> | <img src="screenshots/night_tint_menu.png" alt="Warm display tint menu" width="240"> |
+| <img src="../../screenshots/V261226/night_bright_menu.png" alt="Night brightness menu" width="240"> | <img src="../../screenshots/V261226/night_tint_menu.png" alt="Warm display tint menu" width="240"> |
 
 ### Music
 
@@ -107,7 +107,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | Now Playing |
 | :---: |
-| <img src="screenshots/playing_track_folder.png" alt="Now Playing track-folder button" width="240"> |
+| <img src="../../screenshots/V261226/playing_track_folder.png" alt="Now Playing track-folder button" width="240"> |
 
 #### Line-Out unplug safety
 
@@ -118,7 +118,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 #### Volume taper and IEM attenuation
 
-**Replaces stock's steep low-end volume jump with smooth 1.0 dB low-range steps, optional IEM attenuation, and live dB readout on the top status bar.** Open System Setting → Z → Music → Volume taper (includes a zoomed low-volume dB curve chart right on the page).
+**Replaces stock's steep low-end volume jump with smooth 1.0 dB low-range steps, optional IEM attenuation, and live dB readout on the top status bar.** Open System Setting → Z → Music → Volume taper.
 
 - Wheel UI numbers stay 0–100 (0 = hard mute); the top status bar shows the active AK4191 attenuation next to the step (for example `25 (-54 dB)`).
 - **Stock (default)**: original AK4191 volume table (+11.5 dB jump across steps 1–3).
@@ -126,9 +126,9 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 - IEM -12 dB and IEM -18 dB: shifts the smooth curve quieter for sensitive earphones (bit-perfect hardware DAC attenuation on PCM and DSD).
 - Applies to headphone output only; Line-Out stays fixed (`LO`).
 
-| Volume taper menu |
-| :---: |
-| <img src="screenshots/volume_taper_menu.png" alt="Volume taper menu" width="240"> |
+| Volume taper menu | Low-gain curve (wheel 1–10) |
+| :---: | :---: |
+| <img src="../../screenshots/V261226/volume_taper_menu.png" alt="Volume taper menu" width="240"> | <img src="screenshots/volume_taper_curve.png" alt="M5 Ultra 10th low-gain volume taper curves (wheel 1-10)" width="480"> |
 
 #### Fixed-step in-track seeking
 
@@ -140,7 +140,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | In-track seek menu | Now Playing seek buttons |
 | :---: | :---: |
-| <img src="screenshots/seek_menu.png" alt="In-track seek menu" width="240"> | <img src="screenshots/playing_seek.png" alt="Now Playing with -15s and +15s seek buttons" width="240"> |
+| <img src="../../screenshots/V261226/seek_menu.png" alt="In-track seek menu" width="240"> | <img src="../../screenshots/V261226/playing_seek.png" alt="Now Playing with -15s and +15s seek buttons" width="240"> |
 
 #### Real-time spectrum analyzer
 
@@ -154,7 +154,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | Spectrum analyzer menu | Track-max spectrum (0..22.1 kHz) |
 | :---: | :---: |
-| <img src="screenshots/vis_menu.png" alt="Spectrum analyzer menu and lossless guide" width="240"> | <img src="screenshots/playing_vis_full.png" alt="Calm track-max FFT spectrum analyzer" width="240"> |
+| <img src="../../screenshots/V261226/vis_menu.png" alt="Spectrum analyzer menu and lossless guide" width="240"> | <img src="../../screenshots/V261226/playing_vis_full.png" alt="Calm track-max FFT spectrum analyzer" width="240"> |
 
 ### System
 
@@ -168,7 +168,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | Auto-standby menu |
 | :---: |
-| <img src="screenshots/auto_standby_menu.png" alt="Auto-standby menu" width="240"> |
+| <img src="../../screenshots/V261226/auto_standby_menu.png" alt="Auto-standby menu" width="240"> |
 
 #### Power-button Standby & Shutdown menu
 
@@ -180,7 +180,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | Power-button dialog |
 | :---: |
-| <img src="screenshots/power_dialog.png" alt="Power-button Cancel, Standby, and Shutdown dialog" width="240"> |
+| <img src="../../screenshots/V261226/power_dialog.png" alt="Power-button Cancel, Standby, and Shutdown dialog" width="240"> |
 
 #### Battery charge limiter
 
@@ -193,7 +193,7 @@ Controls are grouped into **UI**, **Music**, and **System** under System Setting
 
 | Charge limit menu |
 | :---: |
-| <img src="screenshots/charge_limit_menu.png" alt="Charge limit menu" width="240"> |
+| <img src="../../screenshots/V261226/charge_limit_menu.png" alt="Charge limit menu" width="240"> |
 
 #### SFTP Sync
 
@@ -212,7 +212,7 @@ How to connect:
 
 | SFTP Sync |
 | :---: |
-| <img src="screenshots/sftp_sync.png" alt="SFTP Sync menu" width="240"> |
+| <img src="../../screenshots/V261226/sftp_sync.png" alt="SFTP Sync menu" width="240"> |
 
 #### Unrestricted Wi-Fi File Transfer
 
@@ -233,13 +233,13 @@ How to connect:
 
 | Stock OTA update menu |
 | :---: |
-| <img src="screenshots/stock_ota_menu.png" alt="Stock OTA update menu" width="240"> |
+| <img src="../../screenshots/V261226/stock_ota_menu.png" alt="Stock OTA update menu" width="240"> |
 
 ## Files and checksums
 
 | File | Size | Checksum |
 | --- | ---: | --- |
-| `update.bin` | 57,251,840 bytes | MD5: `697fbfb3e557cea42a736353331f1ab7`<br>SHA-256: `ae2f82c5e7992896845aee4484c8e7d8802caffae9dc153d35fc8f010ed4a0db` |
+| `update.bin` | 57,231,360 bytes | MD5: `b91f799a4890d4c56765aa9fa9df1230`<br>SHA-256: `ad2a991a184db098ba18bd2a9b585abb84338ab9836c72b97f395dfe95899f2b` |
 | [md5sum](md5sum) | 45 bytes | MD5 file |
 | [SHA256SUMS](SHA256SUMS) | 77 bytes | SHA-256 file |
 
