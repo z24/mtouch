@@ -1,4 +1,6 @@
 *.bin
 *.zip
+md5sum
+SHA256SUMS
 /dist/
 /pack.sh

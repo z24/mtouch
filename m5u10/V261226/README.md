@@ -87,16 +87,9 @@ UI:
 | :---: | :---: | :---: |
 | <img src="../../screenshots/V261226/z_ui.png" alt="Z UI submenu" width="240"> | <img src="../../screenshots/V261226/z_music.png" alt="Z Music submenu" width="240"> | <img src="../../screenshots/V261226/z_system.png" alt="Z System submenu" width="240"> |
 
-## Files and checksums
-
-| Device | File | Size | Checksum |
-| --- | --- | ---: | --- |
-| M5 Ultra 10th (`m5u10`) | `update.bin` ([md5sum](md5sum) · [SHA256SUMS](SHA256SUMS)) | 57,231,360 bytes | MD5: `b91f799a4890d4c56765aa9fa9df1230`<br>SHA-256: `ad2a991a184db098ba18bd2a9b585abb84338ab9836c72b97f395dfe95899f2b` |
-| M5 Ultra (`m5u`) | `update.bin` ([md5sum](../../m5u/V261226/md5sum) · [SHA256SUMS](../../m5u/V261226/SHA256SUMS)) | 57,231,360 bytes | MD5: `2e9281a9a174a81b69fb5e7d233db490`<br>SHA-256: `fdc567e142907ccc07b667841f772f3afdc24642de0875504c2ccbca7e705802` |
-
 ## Verify and install
 
-Check the file for your exact model before flashing:
+Unzip the release package for your exact model (`m5u10-V261226.zip` or `m5u-V261226.zip` — each bundles `update.bin`, `md5sum`, and `SHA256SUMS`) and verify before flashing:
 
 ```sh
 md5sum -c md5sum

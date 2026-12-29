@@ -25,17 +25,9 @@ The only firmware calibration difference is the AK4191 Low-Gain volume floor (`-
 | MD5 | `a44d08d83db6865b763e944eca8e275e` |
 | SHA-256 | `aebd549fe386033914adadefa2b46d2444760cc20b79bf1cf17a14d941f5726b` |
 
-## Files and checksums
-
-| File | Size | Checksum |
-| --- | ---: | --- |
-| `update.bin` | 57,231,360 bytes | MD5: `2e9281a9a174a81b69fb5e7d233db490`<br>SHA-256: `fdc567e142907ccc07b667841f772f3afdc24642de0875504c2ccbca7e705802` |
-| [md5sum](md5sum) | 45 bytes | MD5 file |
-| [SHA256SUMS](SHA256SUMS) | 77 bytes | SHA-256 file |
-
 ## Verify and install
 
-Check the file before flashing:
+Unzip `m5u-V261226.zip` (includes `update.bin`, `md5sum`, and `SHA256SUMS`) and verify before flashing:
 
 ```sh
 md5sum -c md5sum
