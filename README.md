@@ -10,7 +10,7 @@
 | Device | Releases | Status |
 | --- | --- | --- |
 | [Shanling M5 Ultra 10th Anniversary](https://en.shanling.com/article/101224) | [m5u10/](m5u10/) | Supported (hardware-tested) |
-| [Shanling M5 Ultra](https://en.shanling.com/article/101255) | [m5u/](m5u/) | Experimental (QEMU-verified only; untested on physical hardware) |
+| [Shanling M5 Ultra](https://en.shanling.com/article/101255) | [m5u/](m5u/) | Supported (community-tested) |
 
 ## Disclaimer
 

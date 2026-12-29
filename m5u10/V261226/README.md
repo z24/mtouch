@@ -3,15 +3,13 @@
 **Pre-built Z ROM for Shanling M5 Ultra 10th Anniversary (`m5u10`) and Shanling M5 Ultra (`m5u`).** Keeps the stock kernel and player binary unchanged.
 
 > [!WARNING]
-> **Shanling M5 Ultra 10th Anniversary (`Shanling M5 Ultra_10th`) is NOT Shanling M5 Ultra (`Shanling M5 Ultra`).** They are different models with different firmware. Never cross-flash between `m5u10` and `m5u`.
->
-> **Untested on physical M5 Ultra (`m5u`) hardware:** verified offline via static binary checks and QEMU userspace emulation only. Flash at your own risk; see [disclaimer](../../README.md#disclaimer).
+> **Shanling M5 Ultra 10th Anniversary (`Shanling M5 Ultra_10th`) is NOT Shanling M5 Ultra (`Shanling M5 Ultra`).** They are different models with different firmware. Never cross-flash between `m5u10` and `m5u`. See [disclaimer](../../README.md#disclaimer).
 
 ## Supported models and base stock ROMs
 
 | Field | M5 Ultra 10th (`m5u10`) | M5 Ultra (`m5u`) |
 | --- | --- | --- |
-| Status | Hardware-tested | Experimental (QEMU-verified only) |
+| Status | Hardware-tested | Community-tested |
 | Model | `Shanling M5 Ultra_10th` | `Shanling M5 Ultra` |
 | Stock version | `V1.43` | `V3.15` |
 | Size | 56,555,520 bytes | 56,555,520 bytes |

@@ -1,11 +1,9 @@
 # M5 Ultra · Z V261226
 
-**Pre-built Z ROM for Shanling M5 Ultra.** Keeps the stock kernel and player binary unchanged.
+**Pre-built Z ROM for Shanling M5 Ultra (community-tested).** Keeps the stock kernel and player binary unchanged.
 
 > [!WARNING]
-> **Shanling M5 Ultra (`Shanling M5 Ultra`) is NOT Shanling M5 Ultra 10th Anniversary.** Never flash this ROM onto a Shanling M5 Ultra 10th Anniversary.
->
-> **Untested on physical M5 Ultra hardware:** This build is verified offline via static binary checks and QEMU userspace emulation only. Flash at your own risk; see [disclaimer](../../README.md#disclaimer).
+> **Shanling M5 Ultra (`Shanling M5 Ultra`) is NOT Shanling M5 Ultra 10th Anniversary.** Never flash this ROM onto a Shanling M5 Ultra 10th Anniversary. See [disclaimer](../../README.md#disclaimer).
 
 ## Features and screenshots
 
