@@ -10,6 +10,7 @@
   <b><a href="RELEASE.md">Full feature guide</a></b> ·
   <b><a href="#supported-devices">Supported devices</a></b> ·
   <b><a href="#install-and-restore">Install &amp; restore</a></b> ·
+  <b><a href="#feedback">Feedback</a></b> ·
   <b><a href="#support">Support</a></b>
 </p>
 
@@ -57,6 +58,13 @@ Music stays on your TF card. To restore stock firmware anytime, download officia
 - Only flash files made for your exact model.
 - Check the MD5 or SHA-256 checksum first.
 - Recovery without a working UI is not verified.
+
+## Feedback
+
+Bug reports, feature ideas, and device reports are always welcome.
+
+- GitHub Issues: open an issue on [GitHub](https://github.com/z24/mtouch/issues) for bugs or feature requests.
+- Community thread: join the discussion on [r/DigitalAudioPlayer](https://www.reddit.com/r/DigitalAudioPlayer/comments/1yvhixy/custom_rom_for_shanling_m5_ultra_10th_anniversary/).
 
 ## Support
 
