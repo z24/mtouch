@@ -1,13 +1,13 @@
 <h1 align="center">Z ROM for Shanling M5 Ultra</h1>
 
 <p align="center">
-  Focused audiophile and daily-use upgrades for <b>Shanling M5 Ultra 10th Anniversary</b> and <b>Shanling M5 Ultra</b>.<br>
-  Built on official stock MTouch firmware — stock kernel, player binary, and bit-perfect sound stay untouched.
+  Purist upgrades on stock M5 Ultra firmware — bit-perfect sound, zero bloat.<br>
+  For <b>Shanling M5 Ultra 10th Anniversary</b> and <b>Shanling M5 Ultra</b>.
 </p>
 
 <p align="center">
   <b><a href="https://github.com/z24/mtouch/releases/latest">Download</a></b> ·
-  <b><a href="RELEASE.md">Full feature guide</a></b> ·
+  <b><a href="RELEASE.md">Changelog</a></b> ·
   <b><a href="#supported-devices">Supported devices</a></b> ·
   <b><a href="#install-and-restore">Install &amp; restore</a></b> ·
   <b><a href="#feedback">Feedback</a></b> ·
@@ -29,17 +29,17 @@
 - Effortless daily use: Wi-Fi SFTP folder sync (6-digit PIN), in-folder newest sort, static long filenames, night dimming, and custom boot covers.
 - Reversible & stock-safe: music stays on your TF card, built-in Stock OTA guard prevents accidental overwrites, and stock firmware flashes back anytime.
 
-See [RELEASE.md](RELEASE.md) for the complete feature list, options, base stock ROMs, and screenshots.
+See [RELEASE.md](RELEASE.md) for the release-by-release changelog.
 
 ## Supported devices
 
 > [!WARNING]
 > **Shanling M5 Ultra 10th Anniversary is NOT Shanling M5 Ultra.** They are different models with different firmware. Never flash an `m5u10` ROM onto a standard Shanling M5 Ultra, or an `m5u` ROM onto an M5 Ultra 10th Anniversary.
 
-| Device | Package prefix | Status |
-| --- | --- | --- |
-| [Shanling M5 Ultra 10th Anniversary](https://en.shanling.com/article/101224) | `m5u10-*.zip` | Supported (hardware-tested) |
-| [Shanling M5 Ultra](https://en.shanling.com/article/101255) | `m5u-*.zip` | Supported (community-tested) |
+| Device | Base stock | Package prefix | Status |
+| --- | --- | --- | --- |
+| [Shanling M5 Ultra 10th Anniversary](https://en.shanling.com/article/101224) | `V1.43` | `m5u10-*.zip` | Supported (hardware-tested) |
+| [Shanling M5 Ultra](https://en.shanling.com/article/101255) | `V3.15` | `m5u-*.zip` | Supported (community-tested) |
 
 Currently scoped to the M5 Ultra family only; other Shanling MTouch players are not supported.
 
