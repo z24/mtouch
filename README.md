@@ -20,14 +20,22 @@
   <a href="https://ko-fi.com/z24me"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 </p>
 
+<div align="center">
+
+| System-wide MSEB | AutoEQ / Squiglink PEQ | Lossless spectrum check |
+| :---: | :---: | :---: |
+| <img src="screenshots/eq_mseb.png" alt="MSEB equalizer with live frequency curve" width="220"> | <img src="screenshots/eq_peq.png" alt="AutoEQ and Squiglink PEQ loader with live curve" width="220"> | <img src="screenshots/playing_vis_full.png" alt="Lossless spectrum analyzer on Now Playing" width="220"> |
+
+</div>
+
 ## Highlights
 
-- Pure stock core: keeps stock playback, sound quality, Tidal, AirPlay, and USB DAC completely untouched.
-- Fine volume & IEM control: smooth 1.0 dB low-end steps, -12 / -18 dB bit-perfect DAC attenuation, and live dB readout.
-- Real-time lossless check: calm track-max spectrum analyzer on Now Playing spots transcoded files with minimal battery use.
-- Battery & hardware care: USB charge limit (80–90%), Line-Out unplug safety, faster deep standby, and Power-button Standby.
-- Effortless daily use: Wi-Fi SFTP folder sync (6-digit PIN), in-folder newest sort, static long filenames, night dimming, and custom boot covers.
-- Reversible & stock-safe: music stays on your TF card, built-in Stock OTA guard prevents accidental overwrites, and stock firmware flashes back anytime.
+- Pure stock sound: leaves Shanling's audio engine, Tidal, AirPlay, USB DAC, and bit-perfect playback untouched.
+- System-wide 64-bit EQ: 10-slider MSEB and 12-band AutoEQ / Squiglink PEQ with a live frequency curve (bit-perfect bypass on Off and native DSD).
+- Precision volume & IEM control: smooth 1 dB low-volume steps, -12 / -18 dB hardware DAC attenuation, dB volume limits, and Line-Out unplug safety.
+- Cooler playback & longer battery: skips wasted MQA decoding on regular FLAC, caps charging at 80–90% with gentle 500 mA mode, and boots ~2 seconds faster.
+- Built for local libraries: ~3.9 MB/s Wi-Fi folder sync, real-time lossless spectrum check, smoother list scrolling, newest-first folder sort, and static filenames.
+- Daily polish, fully reversible: quick Z shortcut, Power Restart, night dimming, and update guard — official stock firmware flashes back anytime.
 
 See [RELEASE.md](RELEASE.md) for the release-by-release changelog.
 
@@ -36,16 +44,20 @@ See [RELEASE.md](RELEASE.md) for the release-by-release changelog.
 > [!WARNING]
 > **Shanling M5 Ultra 10th Anniversary is NOT Shanling M5 Ultra.** They are different models with different firmware. Never flash an `m5u10` ROM onto a standard Shanling M5 Ultra, or an `m5u` ROM onto an M5 Ultra 10th Anniversary.
 
+<div align="center">
+
 | Device | Base stock | Package prefix | Status |
-| --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: |
 | [Shanling M5 Ultra 10th Anniversary](https://en.shanling.com/article/101224) | `V1.43` | `m5u10-*.zip` | Supported (hardware-tested) |
 | [Shanling M5 Ultra](https://en.shanling.com/article/101255) | `V3.15` | `m5u-*.zip` | Supported (community-tested) |
+
+</div>
 
 Currently scoped to the M5 Ultra family only; other Shanling MTouch players are not supported.
 
 ## Install and restore
 
-1. Download the release zip for your exact model from [Releases](https://github.com/z24/mtouch/releases/latest), unzip it, and verify `md5sum` or `SHA256SUMS`.
+1. Download the release zip for your exact model from [Releases](https://github.com/z24/mtouch/releases/latest), unzip it, and check the file checksum (`md5sum` or `SHA256SUMS`).
 2. Copy `update.bin` to your TF card root, charge the player, and insert the card.
 3. Open System Setting → System Update → TF card update and confirm.
 
