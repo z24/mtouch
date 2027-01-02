@@ -8,6 +8,7 @@
 <p align="center">
   <b><a href="https://github.com/z24/mtouch/releases/latest">Download</a></b> ·
   <b><a href="RELEASE.md">Changelog</a></b> ·
+  <b><a href="#dual-boot-and-what-stays-in-stock-rom">Dual-boot &amp; Stock</a></b> ·
   <b><a href="#supported-devices">Supported devices</a></b> ·
   <b><a href="#install-and-restore">Install &amp; restore</a></b> ·
   <b><a href="#feedback">Feedback</a></b> ·
@@ -22,22 +23,37 @@
 
 <div align="center">
 
-| System-wide MSEB | AutoEQ / Squiglink PEQ | Lossless spectrum check |
+| Library | Now Playing | Control Deck |
 | :---: | :---: | :---: |
-| <img src="screenshots/eq_mseb.png" alt="MSEB equalizer with live frequency curve" width="220"> | <img src="screenshots/eq_peq.png" alt="AutoEQ and Squiglink PEQ loader with live curve" width="220"> | <img src="screenshots/playing_vis_full.png" alt="Lossless spectrum analyzer on Now Playing" width="220"> |
+| <img src="screenshots/screen_library.png" alt="Dark Studio local Library with folders, CUE albums, and cover art" width="220"> | <img src="screenshots/screen_nowplaying.png" alt="Dark Studio Now Playing with cover art, audio format, and waveform progress bar" width="220"> | <img src="screenshots/screen_control.png" alt="Dark Studio Control Deck with EQ, Battery Care, and Timers" width="220"> |
 
 </div>
 
 ## Highlights
 
-- Pure stock sound: leaves Shanling's audio engine, Tidal, AirPlay, USB DAC, and bit-perfect playback untouched.
-- System-wide 64-bit EQ: 10-slider MSEB and 12-band AutoEQ / Squiglink PEQ with a live frequency curve (bit-perfect bypass on Off and native DSD).
-- Precision volume & IEM control: smooth 1 dB low-volume steps, -12 / -18 dB hardware DAC attenuation, dB volume limits, and Line-Out unplug safety.
-- Cooler playback & longer battery: skips wasted MQA decoding on regular FLAC, caps charging at 80–90% with gentle 500 mA mode, and boots ~2 seconds faster.
-- Built for local libraries: ~3.9 MB/s Wi-Fi folder sync, real-time lossless spectrum check, smoother list scrolling, newest-first folder sort, and static filenames.
-- Daily polish, fully reversible: quick Z shortcut, Power Restart, night dimming, and update guard — official stock firmware flashes back anytime.
+- Dual-boot on untouched Stock ROM: stock MTouch stays untouched underneath, so you can boot straight back into Stock anytime with one tap and a restart — with automatic fallback if Z ever fails to start cleanly.
+- Focused 3-screen Dark Studio design: swipe directly between Library, Now Playing, and Control Deck with no home-screen clutter, a pull-down Quick Shade, and larger, easier-to-read text.
+- Pure sound & 64-bit EQ: keeps Shanling's bit-perfect sound untouched, adds smoother low-volume steps, silent Line-Out unplug safety, and fullscreen MSEB and AutoEQ / Squiglink PEQ with automatic clipping protection.
+- Rich Now Playing & instant folders: browse folders and CUE albums with zero scan wait, view album art and synced or plain lyrics, check lossless files with a calm spectrum view, and seek accurately with Zoom Scrub.
+- Longer battery life & care: estimated ~11–12 h (3.5 mm) / ~9.5–10.2 h (4.4 mm balanced) playback and ~17–22 days Deep Standby, plus 80–90% charge caps, cooler 500 mA / 1.0 A charging, and Wi-Fi + Bluetooth together.
+- Fast Wi-Fi library sync: copy music folders straight to your TF card over Wi-Fi (SFTP) at ~3.9 MB/s, and automatically check update files before flashing.
 
 See [RELEASE.md](RELEASE.md) for the release-by-release changelog.
+
+## Dual-boot and what stays in Stock ROM
+
+**Your official Stock ROM stays completely untouched underneath.** Z runs cleanly on top, and you can switch back to Stock MTouch anytime you want:
+
+1. Tap `Revert to Stock ROM` in Control Deck (or place an empty file named `z-off` in the main folder of your TF card) and restart to boot straight into untouched Stock MTouch.
+2. Delete `z-off` and restart whenever you want to return to Z.
+3. If Z ever fails to start cleanly twice in a row, the player automatically boots back into untouched Stock MTouch so you are never locked out.
+
+Z focuses on fast, distraction-free local music listening. The following stock features are not included in Z and remain available anytime in Stock ROM:
+
+- Streaming & network apps: TIDAL, AirPlay, DLNA, Baidu Netdisk, SyncLink phone remote, and browser Wi-Fi File Transfer *(Z includes ~3.9 MB/s Wi-Fi folder sync instead)*.
+- Library views & playlists: Artist, Album, Genre, and Search views, playlist file import/export, and tag editing *(Z uses instant folder & CUE browsing with Favorites and Play Queue)*.
+- External accessories & Bluetooth Receiver: USB drives (OTG), external CD player/ripper, USB Audio Out to external DACs, and Bluetooth Receiver *(USB DAC input and Bluetooth headphones/speakers work in Z)*.
+- Stock-only settings: DAC digital filters, L/R channel balance, ReplayGain, Car Mode, Bluetooth codec picker, screen rotation toggle, wheel ring LED, custom themes, non-English menus, manual clock/timezone, TF card format, and factory reset *(hardware settings saved in Stock stay intact)*.
 
 ## Supported devices
 
@@ -57,19 +73,19 @@ Currently scoped to the M5 Ultra family only; other Shanling MTouch players are 
 
 ## Install and restore
 
-1. Download the release zip for your exact model from [Releases](https://github.com/z24/mtouch/releases/latest), unzip it, and check the file checksum (`md5sum` or `SHA256SUMS`).
-2. Copy `update.bin` to your TF card root, charge the player, and insert the card.
-3. Open System Setting → System Update → TF card update and confirm.
+1. Download the release zip for your exact model from [Releases](https://github.com/z24/mtouch/releases/latest), unzip it, and verify the download (`md5sum` or `SHA256SUMS`).
+2. Copy `update.bin` to the main folder of your TF card, charge the player, and insert the card.
+3. On Stock MTouch, open System Setting → System Update → TF card update and confirm (on Z, tap `Flash Firmware` in Control Deck).
 
-Music stays on your TF card. To restore stock firmware anytime, download official firmware from [Shanling](https://shanling.com/pages/download/shanling-download-113), copy it as `update.bin` to the TF card root, and flash via the same menu.
+Music stays safe on your TF card. To switch temporarily to Stock, use Dual-Boot (`Revert to Stock ROM` or `z-off`). To remove Z completely anytime, download official firmware from [Shanling](https://shanling.com/pages/download/shanling-download-113), copy it as `update.bin` to the main folder of your TF card, and flash via the same menu.
 
 ## Disclaimer
 
 **Flash at your own risk.** Custom firmware can brick your device, and Z is not responsible for bricked hardware or data loss.
 
 - Only flash files made for your exact model.
-- Check the MD5 or SHA-256 checksum first.
-- Recovery without a working UI is not verified.
+- Verify the download checksum first.
+- Recovery without a working screen is not verified.
 
 ## Feedback
 
@@ -86,6 +102,6 @@ If Z ROM makes your player better, you can support development on [Ko-fi](https:
 
 **No single license covers this whole repository.** Each part stays under its original copyright and terms.
 
-- Stock firmware: Shanling's player, UI assets, and binaries remain property of Shanling.
+- Stock firmware: Shanling's player, graphics, and system files remain property of Shanling.
 - Third-party software: open-source components inside `update.bin` stay under their upstream licenses.
 - Z additions: Z's customizations are licensed under MIT.

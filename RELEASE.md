@@ -2,6 +2,39 @@
 
 Each release leaves Shanling's stock audio engine and bit-perfect sound unchanged. See [README.md](README.md) for highlights, install steps, and disclaimer.
 
+## V270109
+
+New features:
+- All-new 3-screen Dark Studio design: swipe directly between Library, Now Playing, and Control Deck with no home-screen clutter, a pull-down 3×3 Quick Shade, swipe up from the bottom edge to jump to Now Playing, and larger, easier-to-read text.
+- Dual-boot on untouched Stock ROM: stock MTouch stays untouched underneath — tap `Revert to Stock ROM` (or place an empty `z-off` file in the main folder of your TF card) and restart to boot Stock anytime, with automatic fallback if Z ever fails to start cleanly.
+- Upgraded Now Playing screen: double-tap album art to Play/Pause, swipe between album art (from your music files or folders), synced or plain lyrics (from `.lrc` files or saved inside your tracks), and a calm lossless spectrum check with adjustable refresh speed, plus Zoom Scrub so you never accidentally skip while tapping (works while paused too).
+- Instant local Library & Queue: browse folders and CUE albums with zero scan wait, swipe right to go up a folder, manage Favorites and a reorderable Play Queue, and cycle Repeat, Play Once, or Shuffle modes.
+- Simultaneous Wi-Fi & Bluetooth: use Wi-Fi and Bluetooth headphones at the same time, with built-in Wi-Fi and Bluetooth setup right inside Control Deck.
+- Fullscreen 64-bit Equalizer & audio controls: 10-slider MSEB and AutoEQ / Squiglink PEQ with a live frequency curve and automatic clipping protection, smoother low-volume steps, and silent Line-Out unplug safety.
+- Longer battery life & care: estimated ~11–12 h (3.5 mm) / ~9.5–10.2 h (4.4 mm balanced) screen-off playback and ~17–22 days Deep Standby, with `80 / 85 / 90%` Battery Care, cooler `500 mA / 1.0 A / Fast` charging, Screen-Off timer (`15 s` – `30 min` / `Never`), `Double Tap to Wake`, and `Finish Track` / `Finish Album` Sleep Timer.
+- Fast sync & safe flashing: ~3.9 MB/s Wi-Fi folder sync (SFTP) and automatic update file checks before flashing.
+
+Not included in Z (available anytime in Stock ROM):
+- Streaming & network apps: TIDAL, AirPlay, DLNA, Baidu Netdisk, SyncLink phone remote, and browser Wi-Fi File Transfer.
+- Library views & playlists: Artist, Album, Genre, and Search views, playlist file import/export, and tag editing.
+- External accessories & Bluetooth Receiver: USB drives (OTG), external CD player/ripper, USB Audio Out to external DACs, and Bluetooth Receiver.
+- Stock-only settings: DAC digital filters, L/R channel balance, ReplayGain, Car Mode, Bluetooth codec picker, screen rotation toggle, wheel ring LED, custom themes, non-English menus, manual clock/timezone, TF card format, and factory reset.
+
+Fixes:
+- Fixed Bluetooth scanning stopping early and missing headset names.
+- Fixed saved Wi-Fi networks that are out of range still showing up in nearby Wi-Fi.
+- Fixed the Shutdown menu reappearing on screen when waking from Deep Standby.
+- Fixed the screen turning off earlier than set, and fixed the power menu closing right after releasing the volume wheel.
+- Fixed album art loading for PNG covers, active-track highlighting on CUE albums, and seeking while paused.
+
+<div align="center">
+
+| Library | Now Playing | Control Deck |
+| :---: | :---: | :---: |
+| <img src="screenshots/screen_library.png" alt="Dark Studio local Library with folders, CUE albums, and cover art" width="220"> | <img src="screenshots/screen_nowplaying.png" alt="Dark Studio Now Playing with cover art, audio format, and waveform progress bar" width="220"> | <img src="screenshots/screen_control.png" alt="Dark Studio Control Deck with EQ, Battery Care, and Timers" width="220"> |
+
+</div>
+
 ## V270101
 
 New features:
